@@ -1,3 +1,5 @@
+Paper Trading Interface being built for Princeton Trading Club for a competition
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
